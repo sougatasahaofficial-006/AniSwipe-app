@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AniSwipe — Email Confirmed</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #f8fafc;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(168, 85, 247, 0.35), transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(34, 211, 238, 0.25), transparent 45%),
+        #0f0a1f;
+    }
+    .card {
+      width: 100%;
+      max-width: 380px;
+      padding: 36px 28px;
+      text-align: center;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .icon {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 20px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: rgba(52, 211, 153, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      box-shadow: 0 0 28px rgba(52, 211, 153, 0.35);
+      font-size: 32px;
+      color: #34d399;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+    p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: rgba(248, 250, 252, 0.72);
+      margin-bottom: 26px;
+    }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #0f172a;
+      background: linear-gradient(90deg, #a5f3fc, #d8b4fe);
+      box-shadow: 0 0 22px rgba(165, 243, 252, 0.4);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active {
+      transform: scale(0.97);
+    }
+    .note {
+      margin-top: 16px;
+      font-size: 0.8rem;
+      color: rgba(248, 250, 252, 0.48);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="icon">✓</div>
+    <h1>Registration Successful</h1>
+    <p>Your email has been verified. You can now log in to AniSwipe and sync your watchlist.</p>
+    <a class="btn" href="/">Go to Login</a>
+    <div class="note">You can also safely close this tab and return to the app.</div>
+  </main>
+</body>
+</html>

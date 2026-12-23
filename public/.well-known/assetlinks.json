@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.pages.aniswipe.twa",
+      "sha256_cert_fingerprints": [
+        "A1:F2:2B:A8:97:15:E3:A0:2F:FC:BA:62:B9:D8:3C:F2:77:41:93:44:6F:70:55:43:68:DA:C8:BA:57:BB:6A:45"
+      ]
+    }
+  }
+]

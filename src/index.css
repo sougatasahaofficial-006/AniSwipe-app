@@ -1,0 +1,28 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body{background:#090914;color:#fff;font-family:Outfit,system-ui,sans-serif;overflow:hidden}
+.glass{@apply bg-white/[0.08] backdrop-blur-md border border-white/[0.12];}
+.pill{@apply glass rounded-full px-4 py-1.5 text-sm whitespace-nowrap;}
+.on{@apply bg-gradient-to-r from-indigo-500 to-fuchsia-500 shadow-[0_0_16px_rgba(168,85,247,.45)];}
+.orb{position:fixed;width:16rem;height:16rem;border-radius:99px;filter:blur(55px);opacity:.28;animation:drift 22s ease-in-out infinite alternate;pointer-events:none;will-change:transform}
+.shimmer{@apply glass animate-pulse rounded-3xl;}
+@keyframes drift{to{transform:translate(40px,60px) scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.orb{animation:none}}
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+/* Hide scrollbars across Chrome, Brave, Safari, Edge, and Firefox */
+* {
+  -ms-overflow-style: none;  /* IE / Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+*::-webkit-scrollbar {
+  display: none;             /* Chrome, Brave, Safari, Android WebView */
+}
